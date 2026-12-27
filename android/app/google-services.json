@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "302263291661",
+    "project_id": "almgadmi-supplements",
+    "storage_bucket": "almgadmi-supplements.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302263291661:android:1ef33a8599a40ed05faa44",
+        "android_client_info": {
+          "package_name": "com.Awal.almgadmi_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALsQHIQkF-MrWQnRo3imD3S-w5xtgPxrs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302263291661:android:c3673b35148edb895faa44",
+        "android_client_info": {
+          "package_name": "com.example.almgadmi_supplements_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALsQHIQkF-MrWQnRo3imD3S-w5xtgPxrs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
